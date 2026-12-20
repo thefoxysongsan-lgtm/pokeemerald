@@ -23,7 +23,7 @@ jobs:
       - name: Instalar dependencias
         run: |
           sudo apt-get update
-          sudo apt-get install -y build-essential binutils-arm-none-eabi git libpng-dev
+          sudo apt-get install -y build-essential binutils-arm-none-eabi gcc-arm-none-eabi git libpng-dev zlib1g-dev
 
       - name: Compilar e instalar agbcc
         run: |
@@ -32,7 +32,7 @@ jobs:
           ./install.sh ..
 
       - name: Compilar ROM
-        run: make -j$(nproc) MODERN=1
+        run: make MODERN=1
 
       - name: Subir ROM
         uses: actions/upload-artifact@v4
