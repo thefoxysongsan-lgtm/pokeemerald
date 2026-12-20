@@ -14,14 +14,19 @@ jobs:
       - name: Descargar proyecto
         uses: actions/checkout@v4
 
+      - name: Descargar agbcc
+        uses: actions/checkout@v4
+        with:
+          repository: pret/agbcc
+          path: agbcc
+
       - name: Instalar dependencias
         run: |
           sudo apt-get update
           sudo apt-get install -y build-essential binutils-arm-none-eabi git libpng-dev
 
-      - name: Descargar e instalar agbcc
+      - name: Compilar e instalar agbcc
         run: |
-          git clone https://github.com
           cd agbcc
           ./build.sh
           ./install.sh ..
