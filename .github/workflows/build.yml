@@ -1,41 +1,22 @@
-name: Compilar ROM
-
+name: Diagnostico
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - master
-      - main
-
 jobs:
-  build:
+  recolectar:
     runs-on: ubuntu-latest
     steps:
-      - name: Descargar proyecto
-        uses: actions/checkout@v4
-
-      - name: Descargar agbcc
-        uses: actions/checkout@v4
-        with:
-          repository: pret/agbcc
-          path: agbcc
-
-      - name: Instalar dependencias
+      - uses: actions/checkout@v4
+      - name: Reunir archivos
         run: |
-          sudo apt-get update
-          sudo apt-get install -y build-essential binutils-arm-none-eabi gcc-arm-none-eabi git libpng-dev zlib1g-dev
-
-      - name: Compilar e instalar agbcc
-        run: |
-          cd agbcc
-          ./build.sh
-          ./install.sh ..
-
-      - name: Compilar ROM
-        run: make MODERN=1
-
-      - name: Subir ROM
-        uses: actions/upload-artifact@v4
+          mkdir diag
+          find graphics/object_events -type f | sort > diag/listado_object_events.txt || true
+          cp -r graphics/object_events/pics/people/brendan diag/brendan || true
+          cp -r graphics/object_events/pics/people/may diag/may || true
+          cp -r graphics/object_events/palettes diag/palettes || true
+          cp src/data/object_events/*.h diag/ || true
+          cp include/constants/event_objects.h diag/ || true
+          cp src/field_player_avatar.c diag/ || true
+      - uses: actions/upload-artifact@v4
         with:
-          name: pokeemerald-rom
-          path: "*.gba"
+          name: diagnostico
+          path: diag
