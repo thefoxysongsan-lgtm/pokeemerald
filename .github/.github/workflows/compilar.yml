@@ -1,0 +1,19 @@
+name: Compilar
+on:
+  workflow_dispatch:
+  push:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar herramientas
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev git
+      - name: Compilar
+        run: make -j$(nproc) MODERN=1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rom
+          path: "*.gba"
