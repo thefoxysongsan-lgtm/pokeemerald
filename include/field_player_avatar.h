@@ -43,6 +43,15 @@ void SetPlayerAvatarFieldMove(void);
 u8 GetPlayerAvatarGraphicsIdByCurrentState(void);
 void SetPlayerAvatarStateMask(u8 flags);
 u8 GetPlayerAvatarGraphicsIdByStateId(u8 state);
+
+// Protagonistas (Isla Cronos)
+#define PROTAGONIST_RODRIGO 0
+#define PROTAGONIST_JOAQUI  1
+#define PROTAGONIST_XAVIER  2
+#define PROTAGONIST_COUNT   3
+u8 GetActiveProtagonist(void);
+void SetActiveProtagonist(u8 protagonist);
+void SwitchProtagonist(void);
 u8 GetJumpSpecialMovementAction(u8);
 bool8 PartyHasMonWithSurf(void);
 bool8 IsPlayerFacingSurfableFishableWater(void);

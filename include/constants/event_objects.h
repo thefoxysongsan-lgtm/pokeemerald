@@ -253,6 +253,15 @@
 // object graphics that can be removed. If more graphics are needed, anything that
 // stores graphics ids will need to be increased in size. See wiki entry below:
 // https://github.com/pret/pokeemerald/wiki/Feature-Branches#overworld-expansion
+// Protagonista Xavier: reutiliza ids que el juego no usa (muñecos sin uso y enlace Rubí/Zafiro)
+#define OBJ_EVENT_GFX_XAVIER_NORMAL       OBJ_EVENT_GFX_UNUSED_NATU_DOLL
+#define OBJ_EVENT_GFX_XAVIER_MACH_BIKE    OBJ_EVENT_GFX_UNUSED_MAGNEMITE_DOLL
+#define OBJ_EVENT_GFX_XAVIER_ACRO_BIKE    OBJ_EVENT_GFX_UNUSED_SQUIRTLE_DOLL
+#define OBJ_EVENT_GFX_XAVIER_SURFING      OBJ_EVENT_GFX_UNUSED_WOOPER_DOLL
+#define OBJ_EVENT_GFX_XAVIER_FIELD_MOVE   OBJ_EVENT_GFX_UNUSED_PIKACHU_DOLL
+#define OBJ_EVENT_GFX_XAVIER_FISHING      OBJ_EVENT_GFX_UNUSED_PORYGON2_DOLL
+#define OBJ_EVENT_GFX_XAVIER_WATERING     OBJ_EVENT_GFX_LINK_RS_BRENDAN
+
 #define NUM_OBJ_EVENT_GFX                        239
 
 

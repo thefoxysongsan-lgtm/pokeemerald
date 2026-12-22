@@ -360,3 +360,14 @@ const u32 gObjectEventPic_Lugia[] = INCGFX_U32("graphics/object_events/pics/poke
 const u16 gObjectEventPal_Lugia[] = INCGFX_U16("graphics/object_events/palettes/lugia.pal", ".gbapal");
 const u32 gObjectEventPic_HoOh[] = INCGFX_U32("graphics/object_events/pics/pokemon/ho_oh.png", ".4bpp", "-mwidth 4 -mheight 4");
 const u16 gObjectEventPal_HoOh[] = INCGFX_U16("graphics/object_events/palettes/ho_oh.pal", ".gbapal");
+
+const u32 gObjectEventPic_XavierNormal[] = INCGFX_U32("graphics/object_events/pics/people/xavier/walking.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u32 gObjectEventPic_XavierRunning[] = INCGFX_U32("graphics/object_events/pics/people/xavier/running.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_Xavier[] = INCGFX_U16("graphics/object_events/palettes/xavier.pal", ".gbapal");
+const u16 gObjectEventPal_XavierReflection[] = INCGFX_U16("graphics/object_events/palettes/xavier_reflection.pal", ".gbapal");
+const u32 gObjectEventPic_XavierFieldMove[] = INCGFX_U32("graphics/object_events/pics/people/xavier/field_move.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_XavierSurfing[] = INCGFX_U32("graphics/object_events/pics/people/xavier/surfing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_XavierMachBike[] = INCGFX_U32("graphics/object_events/pics/people/xavier/mach_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_XavierAcroBike[] = INCGFX_U32("graphics/object_events/pics/people/xavier/acro_bike.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_XavierFishing[] = INCGFX_U32("graphics/object_events/pics/people/xavier/fishing.png", ".4bpp", "-mwidth 4 -mheight 4");
+const u32 gObjectEventPic_XavierWatering[] = INCGFX_U32("graphics/object_events/pics/people/xavier/watering.png", ".4bpp", "-mwidth 4 -mheight 4");

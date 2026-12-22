@@ -83,6 +83,7 @@ void FieldClearPlayerInput(struct FieldInput *input)
     input->input_field_1_1 = FALSE;
     input->input_field_1_2 = FALSE;
     input->input_field_1_3 = FALSE;
+    input->switchProtagonist = FALSE;
     input->dpadDirection = 0;
 }
 
@@ -98,7 +99,10 @@ void FieldGetPlayerInput(struct FieldInput *input, u16 newKeys, u16 heldKeys)
         {
             if (newKeys & START_BUTTON)
                 input->pressedStartButton = TRUE;
-            if (newKeys & SELECT_BUTTON)
+            if (((newKeys & L_BUTTON) && (heldKeys & SELECT_BUTTON))
+             || ((newKeys & SELECT_BUTTON) && (heldKeys & L_BUTTON)))
+                input->switchProtagonist = TRUE;
+            else if (newKeys & SELECT_BUTTON)
                 input->pressedSelectButton = TRUE;
             if (newKeys & A_BUTTON)
                 input->pressedAButton = TRUE;
@@ -139,6 +143,12 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
 
     gSpecialVar_LastTalked = LOCALID_NONE;
     gSelectedObjectEvent = 0;
+
+    if (input->switchProtagonist)
+    {
+        SwitchProtagonist();
+        return FALSE;
+    }
 
     playerDirection = GetPlayerFacingDirection();
     GetPlayerPosition(&position);

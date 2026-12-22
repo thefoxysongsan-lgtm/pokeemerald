@@ -1,3 +1,10 @@
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_XavierNormal;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_XavierMachBike;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_XavierAcroBike;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_XavierSurfing;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_XavierFieldMove;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_XavierFishing;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_XavierWatering;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanNormal;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanMachBike;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BrendanSurfing;
@@ -323,12 +330,12 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_SPENSER] =                  &gObjectEventGraphicsInfo_Spenser,
     [OBJ_EVENT_GFX_NOLAND] =                   &gObjectEventGraphicsInfo_Noland,
     [OBJ_EVENT_GFX_LUCY] =                     &gObjectEventGraphicsInfo_Lucy,
-    [OBJ_EVENT_GFX_UNUSED_NATU_DOLL] =         &gObjectEventGraphicsInfo_UnusedNatuDoll,
-    [OBJ_EVENT_GFX_UNUSED_MAGNEMITE_DOLL] =    &gObjectEventGraphicsInfo_UnusedMagnemiteDoll,
-    [OBJ_EVENT_GFX_UNUSED_SQUIRTLE_DOLL] =     &gObjectEventGraphicsInfo_UnusedSquirtleDoll,
-    [OBJ_EVENT_GFX_UNUSED_WOOPER_DOLL] =       &gObjectEventGraphicsInfo_UnusedWooperDoll,
-    [OBJ_EVENT_GFX_UNUSED_PIKACHU_DOLL] =      &gObjectEventGraphicsInfo_UnusedPikachuDoll,
-    [OBJ_EVENT_GFX_UNUSED_PORYGON2_DOLL] =     &gObjectEventGraphicsInfo_UnusedPorygon2Doll,
+    [OBJ_EVENT_GFX_XAVIER_NORMAL] =            &gObjectEventGraphicsInfo_XavierNormal,
+    [OBJ_EVENT_GFX_XAVIER_MACH_BIKE] =         &gObjectEventGraphicsInfo_XavierMachBike,
+    [OBJ_EVENT_GFX_XAVIER_ACRO_BIKE] =         &gObjectEventGraphicsInfo_XavierAcroBike,
+    [OBJ_EVENT_GFX_XAVIER_SURFING] =           &gObjectEventGraphicsInfo_XavierSurfing,
+    [OBJ_EVENT_GFX_XAVIER_FIELD_MOVE] =        &gObjectEventGraphicsInfo_XavierFieldMove,
+    [OBJ_EVENT_GFX_XAVIER_FISHING] =           &gObjectEventGraphicsInfo_XavierFishing,
     [OBJ_EVENT_GFX_CUTTABLE_TREE] =            &gObjectEventGraphicsInfo_CuttableTree,
     [OBJ_EVENT_GFX_MART_EMPLOYEE] =            &gObjectEventGraphicsInfo_MartEmployee,
     [OBJ_EVENT_GFX_ROOFTOP_SALE_WOMAN] =       &gObjectEventGraphicsInfo_RooftopSaleWoman,
@@ -482,7 +489,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_DEOXYS] =                   &gObjectEventGraphicsInfo_Deoxys,
     [OBJ_EVENT_GFX_DEOXYS_TRIANGLE] =          &gObjectEventGraphicsInfo_BirthIslandStone,
     [OBJ_EVENT_GFX_BRANDON] =                  &gObjectEventGraphicsInfo_Brandon,
-    [OBJ_EVENT_GFX_LINK_RS_BRENDAN] =          &gObjectEventGraphicsInfo_RubySapphireBrendan,
+    [OBJ_EVENT_GFX_XAVIER_WATERING] =          &gObjectEventGraphicsInfo_XavierWatering,
     [OBJ_EVENT_GFX_LINK_RS_MAY] =              &gObjectEventGraphicsInfo_RubySapphireMay,
     [OBJ_EVENT_GFX_LUGIA] =                    &gObjectEventGraphicsInfo_Lugia,
     [OBJ_EVENT_GFX_HOOH] =                     &gObjectEventGraphicsInfo_HoOh,

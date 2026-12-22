@@ -2172,3 +2172,116 @@ static const struct SpriteFrameImage sPicTable_RubySapphireMay[] = {
     overworld_frame(gObjectEventPic_RubySapphireMayNormal, 2, 4, 7),
     overworld_frame(gObjectEventPic_RubySapphireMayNormal, 2, 4, 8),
 };
+
+static const struct SpriteFrameImage sPicTable_XavierNormal[] = {
+    overworld_frame(gObjectEventPic_XavierNormal, 2, 4, 0),
+    overworld_frame(gObjectEventPic_XavierNormal, 2, 4, 1),
+    overworld_frame(gObjectEventPic_XavierNormal, 2, 4, 2),
+    overworld_frame(gObjectEventPic_XavierNormal, 2, 4, 3),
+    overworld_frame(gObjectEventPic_XavierNormal, 2, 4, 4),
+    overworld_frame(gObjectEventPic_XavierNormal, 2, 4, 5),
+    overworld_frame(gObjectEventPic_XavierNormal, 2, 4, 6),
+    overworld_frame(gObjectEventPic_XavierNormal, 2, 4, 7),
+    overworld_frame(gObjectEventPic_XavierNormal, 2, 4, 8),
+    overworld_frame(gObjectEventPic_XavierRunning, 2, 4, 0),
+    overworld_frame(gObjectEventPic_XavierRunning, 2, 4, 1),
+    overworld_frame(gObjectEventPic_XavierRunning, 2, 4, 2),
+    overworld_frame(gObjectEventPic_XavierRunning, 2, 4, 3),
+    overworld_frame(gObjectEventPic_XavierRunning, 2, 4, 4),
+    overworld_frame(gObjectEventPic_XavierRunning, 2, 4, 5),
+    overworld_frame(gObjectEventPic_XavierRunning, 2, 4, 6),
+    overworld_frame(gObjectEventPic_XavierRunning, 2, 4, 7),
+    overworld_frame(gObjectEventPic_XavierRunning, 2, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_XavierMachBike[] = {
+    overworld_frame(gObjectEventPic_XavierMachBike, 4, 4, 0),
+    overworld_frame(gObjectEventPic_XavierMachBike, 4, 4, 1),
+    overworld_frame(gObjectEventPic_XavierMachBike, 4, 4, 2),
+    overworld_frame(gObjectEventPic_XavierMachBike, 4, 4, 3),
+    overworld_frame(gObjectEventPic_XavierMachBike, 4, 4, 4),
+    overworld_frame(gObjectEventPic_XavierMachBike, 4, 4, 5),
+    overworld_frame(gObjectEventPic_XavierMachBike, 4, 4, 6),
+    overworld_frame(gObjectEventPic_XavierMachBike, 4, 4, 7),
+    overworld_frame(gObjectEventPic_XavierMachBike, 4, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_XavierAcroBike[] = {
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 0),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 1),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 2),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 3),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 4),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 5),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 6),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 7),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 8),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 9),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 10),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 11),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 12),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 13),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 14),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 15),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 16),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 17),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 18),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 19),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 20),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 21),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 22),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 23),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 24),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 25),
+    overworld_frame(gObjectEventPic_XavierAcroBike, 4, 4, 26),
+};
+
+static const struct SpriteFrameImage sPicTable_XavierSurfing[] = {
+    overworld_frame(gObjectEventPic_XavierSurfing, 4, 4, 0),
+    overworld_frame(gObjectEventPic_XavierSurfing, 4, 4, 2),
+    overworld_frame(gObjectEventPic_XavierSurfing, 4, 4, 4),
+    overworld_frame(gObjectEventPic_XavierSurfing, 4, 4, 0),
+    overworld_frame(gObjectEventPic_XavierSurfing, 4, 4, 0),
+    overworld_frame(gObjectEventPic_XavierSurfing, 4, 4, 2),
+    overworld_frame(gObjectEventPic_XavierSurfing, 4, 4, 2),
+    overworld_frame(gObjectEventPic_XavierSurfing, 4, 4, 4),
+    overworld_frame(gObjectEventPic_XavierSurfing, 4, 4, 4),
+    overworld_frame(gObjectEventPic_XavierSurfing, 4, 4, 1),
+    overworld_frame(gObjectEventPic_XavierSurfing, 4, 4, 3),
+    overworld_frame(gObjectEventPic_XavierSurfing, 4, 4, 5),
+};
+
+static const struct SpriteFrameImage sPicTable_XavierFieldMove[] = {
+    overworld_frame(gObjectEventPic_XavierFieldMove, 4, 4, 0),
+    overworld_frame(gObjectEventPic_XavierFieldMove, 4, 4, 1),
+    overworld_frame(gObjectEventPic_XavierFieldMove, 4, 4, 2),
+    overworld_frame(gObjectEventPic_XavierFieldMove, 4, 4, 3),
+    overworld_frame(gObjectEventPic_XavierFieldMove, 4, 4, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_XavierFishing[] = {
+    overworld_frame(gObjectEventPic_XavierFishing, 4, 4, 0),
+    overworld_frame(gObjectEventPic_XavierFishing, 4, 4, 1),
+    overworld_frame(gObjectEventPic_XavierFishing, 4, 4, 2),
+    overworld_frame(gObjectEventPic_XavierFishing, 4, 4, 3),
+    overworld_frame(gObjectEventPic_XavierFishing, 4, 4, 4),
+    overworld_frame(gObjectEventPic_XavierFishing, 4, 4, 5),
+    overworld_frame(gObjectEventPic_XavierFishing, 4, 4, 6),
+    overworld_frame(gObjectEventPic_XavierFishing, 4, 4, 7),
+    overworld_frame(gObjectEventPic_XavierFishing, 4, 4, 8),
+    overworld_frame(gObjectEventPic_XavierFishing, 4, 4, 9),
+    overworld_frame(gObjectEventPic_XavierFishing, 4, 4, 10),
+    overworld_frame(gObjectEventPic_XavierFishing, 4, 4, 11),
+};
+
+static const struct SpriteFrameImage sPicTable_XavierWatering[] = {
+    overworld_frame(gObjectEventPic_XavierWatering, 4, 4, 0),
+    overworld_frame(gObjectEventPic_XavierWatering, 4, 4, 2),
+    overworld_frame(gObjectEventPic_XavierWatering, 4, 4, 4),
+    overworld_frame(gObjectEventPic_XavierWatering, 4, 4, 1),
+    overworld_frame(gObjectEventPic_XavierWatering, 4, 4, 1),
+    overworld_frame(gObjectEventPic_XavierWatering, 4, 4, 3),
+    overworld_frame(gObjectEventPic_XavierWatering, 4, 4, 3),
+    overworld_frame(gObjectEventPic_XavierWatering, 4, 4, 5),
+    overworld_frame(gObjectEventPic_XavierWatering, 4, 4, 5),
+};

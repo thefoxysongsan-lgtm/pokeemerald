@@ -324,4 +324,8 @@
 
 #define VAR_TEMP_TRANSFERRED_SPECIES  VAR_TEMP_1
 
+// Demo Isla Cronos
+#define VAR_PROTAGONISTA   VAR_UNUSED_0x40DB // 0 = sin elegir (usa el género), 1 = Rodrigo, 2 = Joaqui, 3 = Xavier
+#define VAR_MODO_EQUIPOS   VAR_UNUSED_0x40DC // 0 = equipo compartido, 1 = equipos separados
+
 #endif // GUARD_CONSTANTS_VARS_H
