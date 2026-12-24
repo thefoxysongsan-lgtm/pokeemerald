@@ -1,1 +1,68 @@
-{"name":"Compilar","on":["workflow_dispatch","push"],"permissions":{"contents":"write"},"jobs":{"build":{"runs-on":"ubuntu-latest","steps":[{"uses":"actions/checkout@v4"},{"name":"Aplicar cambios","run":"if [ -f cambios.zip ]; then unzip -o cambios.zip && rm cambios.zip && git config user.name actions && git config user.email actions@users.noreply.github.com && git add -A && git commit -m 'Aplicar cambios' && git push; fi"},{"name":"Reparar","run":"if [ ! -f include/constants/characters.h ]; then echo 'FALTA characters.h'; git status --short | head -20; git log --oneline -3; git checkout -- include/constants/characters.h || curl -fsSL https://raw.githubusercontent.com/pret/pokeemerald/master/include/constants/characters.h -o include/constants/characters.h; fi; ls -la include/constants | head -6; ls tools"},{"name":"Instalar herramientas","run":"sudo apt-get update && sudo apt-get install -y build-essential binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev git"},{"name":"Compilar","run":"set -o pipefail; make -j$(nproc) MODERN=1 2>&1 | tee build.log || { echo '=== ERRORES ==='; grep -n -i -E 'fatal|: error|[*][*][*]|failed|cannot|invalid|undefined' build.log | head -40; exit 1; }"},{"uses":"actions/upload-artifact@v4","with":{"name":"rom","path":"*.gba"}}]}}}
+name: Compilar ROM
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar proyecto
+        uses: actions/checkout@v4
+
+      - name: Aplicar cambios
+        run: |
+          if [ -f cambios.zip ]; then
+            unzip -o cambios.zip
+            rm cambios.zip
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@https://github.com"
+            git add -A
+            git commit -m "Aplicar cambios" || true
+            git push || true
+          fi
+
+      - name: Reparar archivos base si faltan
+        run: |
+          if [ ! -f include/constants/characters.h ]; then
+            curl -fsSL https://githubusercontent.com -o include/constants/characters.h
+          fi
+
+      - name: Descargar agbcc
+        uses: actions/checkout@v4
+        with:
+          repository: pret/agbcc
+          path: agbcc
+
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi git libpng-dev zlib1g-dev
+
+      - name: Compilar e instalar agbcc
+        run: |
+          cd agbcc
+          ./build.sh
+          ./install.sh ..
+
+      - name: Compilar ROM
+        run: |
+          set -o pipefail
+          make -j$(nproc) MODERN=1 2>&1 | tee build.log || {
+            echo "=== ERRORES ==="
+            grep -n -i -E "fatal:|error|\*\*\*|failed|cannot|invalid|undefined" build.log | head -40
+            exit 1
+          }
+
+      - name: Subir ROM
+        uses: actions/upload-artifact@v4
+        with:
+          name: pokeemerald-rom
+          path: "*.gba"
