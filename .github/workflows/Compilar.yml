@@ -1,11 +1,12 @@
-name: Compilar ROM
+      - name: Compilar ROM
+        run: |
+          set -o pipefail
+          make -j$(nproc) MODERN=1 2>&1 | tee build.log || {
+            echo "=== ERRORES ENCONTRADOS ==="
+            grep -n -i -E "fatal:|error:|Error|No rule|undefined|invalid" build.log | tail -30
+            exit 1
+          }
 
-on:
-  workflow_dispatch:
-  push:
-    branches:
-      - master
-      - main
 
 permissions:
   contents: write
