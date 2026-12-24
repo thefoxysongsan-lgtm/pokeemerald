@@ -29,11 +29,13 @@ jobs:
             git push || true
           fi
 
-      - name: Reparar archivos base si faltan
+            - name: Reparar archivos base si faltan
         run: |
           if [ ! -f include/constants/characters.h ]; then
-            curl -fsSL https://githubusercontent.com -o include/constants/characters.h
+            mkdir -p include/constants
+            git log -n 1 --pretty=format:%H -- include/constants/characters.h | xargs -I {} git checkout {} -- include/constants/characters.h
           fi
+
 
       - name: Descargar agbcc
         uses: actions/checkout@v4
